@@ -99,3 +99,9 @@ Root site: [nicholaskouns-create.github.io](https://nicholaskouns-create.github.
 
 Catalogues: [Public App Index](https://gem-sunny-beacon-mountain.grok.me/) · [Instruments](https://nicholaskouns-create.github.io/instruments/) · [E47 Identity bulletin](https://nicholaskouns-create.github.io/e47-identity/).
 <!-- E47-RELATED-REPOS:END -->
+
+
+<!-- E47-QEC-LINK-20261129 -->
+### E₄₇ quantum error correction · linked research
+[Canonical QEC proof](https://nicholaskouns-create.github.io/E47-Kartekeya/interfaces/e47-qec/) · [Python validator](https://github.com/nicholaskouns-create/E47-Kartekeya/blob/main/research/e47-qec/validate_qec.py) · [Identity mirror](https://nicholaskouns-create.github.io/Identity/research/e47-qec/). Knill–Laflamme correctable isometric error family and CPTP recovery; classical simulation only. Additive reference independent of Radar.
+<!-- /E47-QEC-LINK-20261129 -->
