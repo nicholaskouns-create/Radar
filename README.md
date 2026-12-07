@@ -105,3 +105,6 @@ Catalogues: [Public App Index](https://gem-sunny-beacon-mountain.grok.me/) · [I
 ### E₄₇ quantum error correction · linked research
 [Canonical QEC proof](https://nicholaskouns-create.github.io/E47-Kartekeya/interfaces/e47-qec/) · [Python validator](https://github.com/nicholaskouns-create/E47-Kartekeya/blob/main/research/e47-qec/validate_qec.py) · [Identity mirror](https://nicholaskouns-create.github.io/Identity/research/e47-qec/). Knill–Laflamme correctable isometric error family and CPTP recovery; classical simulation only. Additive reference independent of Radar.
 <!-- /E47-QEC-LINK-20261129 -->
+
+## Independent representation theory
+[Principal SU(3) → SU(2) → E₄₇](https://nicholaskouns-create.github.io/E47-Kartekeya/interfaces/grid-stability/formal/su3/) · exact Python and dual-compiled finite matrix identities.
