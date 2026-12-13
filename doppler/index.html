@@ -26,4 +26,5 @@ try {
  });
  map.on('error',e=>{console.warn('Radar map error',e.error);if(e.error)status.textContent='Map source error: '+String(e.error.message||e.error)});
 } catch(e){status.textContent='Map initialization failure: '+String(e.message||e);}
-</script></body></html>
+</script><script src="../../Identity/grid/global-data.js" defer></script>
+</body></html>
