@@ -73,3 +73,7 @@
   }
 }
 @media screen {body>.sf-imprint~a {font:400 23px Georgia,serif;color:#103b3c;border:0;border-bottom:1px solid #b5c0b7;padding:14px 0;border-radius:0} body>.sf-imprint~a::after {content:"↗";float:right}}
+
+@media screen {
+  body:has(>a[style*="position:fixed"][style*="right:12px"][style*="top:12px"]) .sf-imprint{padding-right:max(0px,calc(90px - (100vw - min(1180px,100vw - 36px))/2))}
+}
