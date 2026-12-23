@@ -18,7 +18,9 @@ Mobile-first, offline-capable browser laboratory with six optical geometry lesso
 Research documentation: [KKP-RADAR concept proposal](https://docs.google.com/document/d/1cTyRJIj5FR9_afL3KWm9JMAiF_1T3fCVqmOBPLpmhbo/edit) · [Phase-retaining ADC prototype](src/e47_radar/adc.py).
 
 
-> **Current license:** [All Rights Reserved](LICENSE) for owned original material. No new reuse permission. Earlier licenses and third-party/public-domain rights remain unaffected.
+> **Current license:** [All Rights Reserved](LICENSE) for owned original material. No new reuse permission, except for the proof files. Earlier licenses and third-party/public-domain rights remain unaffected.
+>
+> **Proof files are open:** the Lean and Coq proofs here are licensed under [Apache 2.0](LICENSE-PROOFS). Use them, share them and build on them.
 
 
 E47 × public radar reproducible benchmark. **Exact algebra, synthetic experiments, and measured-data results are separate evidence classes.** No measured AUC is claimed until real phase-preserving data and labels have been processed.
