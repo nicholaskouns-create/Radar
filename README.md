@@ -2,6 +2,8 @@
 
 # Radar
 
+> **The paper:** N. S. Kouns, [Moment selection in tensor powers of SU(2) representations: Fibonacci–Lucas carriers and a Pell ladder](https://doi.org/10.5281/zenodo.25579297), preprint, 2026. DOI 10.5281/zenodo.25579297.
+
 ## Grid × Radar · Multimodal Live Observatory
 
 [**Open the Radar live multimodal map**](https://nicholaskouns-create.github.io/Radar/doppler/) · [Grid standalone](https://nicholaskouns-create.github.io/Identity/grid/radar/) · [Full source and provenance](MULTIMODAL.md).
